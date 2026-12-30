@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ẩm Thực đường phố</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <style>
+       nav
+      {
+        background-color: rgb(255, 255, 255);
+      }
+      h1 {
+        color: rgb(255, 229, 113);
+        font-weight: bold;
+      }
+      p {
+        color: #ff893b;
+        font-weight: bold;
+      }
+      .carousel-inner
+      {
+       -o-object-fit: cover;
+        object-fit: cover;
+        width: 100%;
+        height: 600px;
+      }
+      .kiki 
+      {
+        text-align: center;
+        color: rgb(231, 1, 1);
+      }
+      .card-body{
+        background-color: rgb(255, 245, 187);
+        padding: 10x;
+       
+      }
+      .card h5{
+        color: rgb(238, 104, 15);
+      }
+      .card h3{
+        color: rgb(230, 21, 21);
+        font-weight: bold;
+      }
+      .card h6 {
+        color: rgb(252, 230, 230);
+      }
+      .card .btn-priamy{
+        background-color: cornflowerblue;
+        border-color: cyan;
+        color: crimson;
+      }
+      .card .btn-priamy:hover{
+        background-color: cornflowerblue;
+        border-color: cyan;
+      }
+      .navbar{
+        background-color: rgba(182, 11, 25, 0.932) !important;
+      }
+      .navbar a{
+        color: rgb(255, 145, 0) !important;
+        font-weight: bold;
+      }
+      .card {
+         border: 3px solid rgb(255, 152, 186); 
+         border-radius: 5px;
+         overflow: hidden;
+         box-shadow: 0 4px 10px ;
+         transition:  0.3s;
+      }
+      .card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 6px 15px ; 
+       }
+       body {
+        background-color: rgb(255, 241, 196);
+       }
+        header .container{
+        background-color: rgba(155, 2, 10, 0.993) !important;
+      }
+      .btn{
+        background-color: rgb(172, 0, 23);
+        color: yellow;
+        width: 300px;
+        margin-left: 32px;
+        
+      }
+      .btn:hover{
+        background-color:rgb(230, 1, 1);
+        border-color:rgb(230, 1, 1);
+        transform: scale(1.03);
+        color: rgb(245, 245, 108);
+      }
+      header .logo{
+        width: 150px;
+        height: auto;
+        position: absolute;
+        top: 15px;
+        left: 40px;
+      }
+      
+    </style>
+</head>
+<body>
+  <header>
+    <div class="container p-5 bg-primary text-white text-center"
+        style="position: relative;">
+        <img src="lg.png" alt="Logo" class="logo">
+        <h1>KHU PHỐ ẨM THỰC NGON NHẤT NHÌ TPHCM</h1>
+        <p>"Nơi thỏa sức hưởng thụ ẩm thực nước nhà!"</p> 
+      </div> 
+      </header>
+      <div class="container ">
+        <div class="row">
+      <nav class="navbar navbar-expand-lg -tertiary">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"><i class="bi bi-house-door"></i>Trang Chủ</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="amthucgthieu.html">Giới Thiệu</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Địa Điểm
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="">Hóc Môn</a></li>
+                    <li><a class="dropdown-item" href="#">Gò Vấp</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">Quận 1,..</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Đặt Hàng
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="https://ohay.vn/dich-vu/nha-hang-5-sao-tphcm/">🎟️Nhà Hàng 5⭐</a></li>
+                    <li><a class="dropdown-item" href="https://www.klook.com/vi/destination/c33-ho-chi-minh-city/1005-food-tours/?msockid=0a79374aec1d6d70099a2f75ed226c18">🎫Vé Tour Ẩm Thực</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="https://shopeefood.vn/ho-chi-minh/food"> Đặt Online</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#"><i class="bi bi-link"></i>Liên Hệ</a>
+                </li>
+              </ul>
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+              </form>
+            </div>
+          </div>
+        </nav>
+        </div>
+        <div class="container mt-5">
+            <div class="row ">
+              <div class="col">
+          <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active"data-bs-interval="2000">
+                <img src=";;.webp" class="d-block w-100" alt="..." height="550px">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="ct.jpg" class="d-block w-100" alt="..." height="550px">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="oc.jpg" class="d-block w-100" alt="..." height="550px">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <h1 class="kiki">ĐỊA ĐIỂM ẨM THỰC ĐÁNG CHÚ Ý:</h1>
+      <div class="row mt-3">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="1.jpg" alt="" class="w-100 fit-image" height="200px" >
+            <div class="card-body">
+              <h3>HÓC MÔN<br>
+                <h5>"Nổi tiếng với những hàng sạch sẽ,giá cả hssv"</h5>
+              </h3>
+              <div class="row">
+                <div class="">
+                  <a href="xemamthuc.html"><button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#myModal">
+                   XEM
+                  </button></a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      <div class="col-md-4">
+          <div class="card">
+            <img src="2.jpg" alt="" class="w-100 fit-image " height="200px">
+            <div class="card-body">
+              <h3>QUẬN 12<br>
+                <h5>"Mỗi lần nhắc tới là nhớ những hàng quán đêm khuya náo nhịp"</h5>
+              </h3>
+              <div class="">
+                <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#myModal">
+                 XEM
+                </button></div>
+            </div>
+          </div>
+        </div>
+      <div class="col-md-4">
+          <div class="card">
+            <img src="3.jpg" alt="" class="w-100 fit-image" height="200px">
+            <div class="card-body">
+              <h3>QUẬN 1<br>
+                <h5>"Nhịp sống về đem hối hả cùng với những hàng quán hot trend"</h5>
+              </h3>
+              <div class="">
+                <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#myModal">
+                 XEM
+                </button></div>
+            </div>
+          </div>
+        </div>
+            </div>
+            <div class="row mt-3">
+              <div class="col-md-4">
+                <div class="card">
+                  <img src="4.jpg" alt="" class="w-100 fit-image" height="200px" >
+                  <div class="card-body">
+                    <h3>GÒ VẤP<br>
+                      <h5>"Với nhiều địa điểm vui chơi đông đúc với nếp sống về đêm của người Sài Gòn"</h5>
+                    </h3>
+                    <div class="row">
+                      <div class="">
+                        <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#myModal">
+                         XEM
+                        </button></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            <div class="col-md-4">
+                <div class="card">
+                  <img src="5.jpg" alt="" class="w-100 fit-image " height="200px">
+                  <div class="card-body">
+                    <h3>BÌNH TÂN<br>
+                     <h5>"Nơi hội tụ những quán cà phê nổi tiếng về góc chụp hình"</h5>
+                    </h3>
+                    <div class="">
+                     <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#myModal">
+                       XEM
+                      </button></div>
+                  </div>
+                </div>
+              </div>
+            <div class="col-md-4">
+                <div class="card">
+                  <img src="6.jpg" alt="" class="w-100 fit-image" height="200px">
+                  <div class="card-body">
+                    <h3>QUẬN 8<br>
+                      <h5>"Nét văn hóa đường phố với quán xá vỉa hè đặc trưng"</h5>
+                    </h3>
+                    <div class="">
+                      <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#myModal">
+                       XEM
+                      </button></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="kuku">
+              <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top"> 
+                <div class="col mb-3"> <a href="/" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none" aria-label="Bootstrap"> 
+                  <svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> </a> <p class="text-body-secondary">TranThanhThao_© 2026💕</p> 
+                </div> <div class="col mb-3"></div> 
+                <div class="col mb-3"> 
+                  <h5>Section</h5> 
+                  <ul class="nav flex-column"> 
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Trang Chủ🏠</a></li> 
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Giới Thiệu</a></li> 
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Điạ Điểm</a></li> 
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Đặt Hàng</a></li> 
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Liên Hệ</a></li> </ul> </div>
+                     <div class="col mb-3"> <h5>Section</h5> 
+                      <ul class="nav flex-column"> 
+                      <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home🏠</a></li> 
+                      <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> 
+                      <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> 
+                      <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> 
+                      <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> </div> 
+                      <div class="col mb-3"> 
+                        <h5>Section</h5> 
+                        <ul class="nav flex-column">
+                           <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home🏠</a></li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> 
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> 
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> 
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> 
+                        </div> 
+                      </footer>
+                    </div>
+          </div>
+        </div>
+</body>
+</html>
